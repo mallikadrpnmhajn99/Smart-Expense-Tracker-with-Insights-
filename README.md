@@ -1,28 +1,24 @@
-# 💰 Smart Expense Tracker with Insights
+Smart Expense Tracker with Insights
 
-A feature-rich **CLI application** built with Python, Pandas, and Matplotlib to help you record, categorize, analyze, and predict your daily personal expenses.
+A feature-rich CLI application built with Python, Pandas, and Matplotlib to help you record, categorize, analyze, and predict your daily personal expenses.
 
----
+-> Features
 
-## 🚀 Features
+Expense CRUD - Add, view, filter, and delete expenses with ease 
+Categorization - 7 built-in categories: Food, Transport, Shopping, Entertainment, Health, Bills, Other 
+Data Persistence - All data stored in CSV format using Pandas 
+Summary Stats - Total spend, daily average, per-category breakdown with ASCII bar chart 
+Visual Charts - 4 Matplotlib charts: Pie, Line trend, Bar comparison, Full dashboard 
+Spending Prediction - Linear regression + moving average ensemble forecast 
+Category Forecast- Per-category next-month prediction with trend arrows 
+Budget Recommendation - 50/30/20 rule-based smart budget advisor 
+Sample Data - One-click realistic demo data loader (3 months of data) 
 
-| Feature | Description |
-|---|---|
-| **Expense CRUD** | Add, view, filter, and delete expenses with ease |
-| **Categorization** | 7 built-in categories: Food, Transport, Shopping, Entertainment, Health, Bills, Other |
-| **Data Persistence** | All data stored in CSV format using Pandas |
-| **Summary Stats** | Total spend, daily average, per-category breakdown with ASCII bar chart |
-| **Visual Charts** | 4 Matplotlib charts: Pie, Line trend, Bar comparison, Full dashboard |
-| **Spending Prediction** | Linear regression + moving average ensemble forecast |
-| **Category Forecast** | Per-category next-month prediction with trend arrows |
-| **Budget Recommendation** | 50/30/20 rule-based smart budget advisor |
-| **Sample Data** | One-click realistic demo data loader (3 months of data) |
 
----
 
-## 📁 Project Structure
+-> Project Structure
 
-```
+
 expense-tracker/
 │
 ├── main.py                  # CLI entry point
@@ -43,13 +39,12 @@ expense-tracker/
     ├── daily_trend.png
     ├── monthly_comparison.png
     └── full_report.png
-```
 
----
 
-## 🛠️ Installation & Setup
 
-```bash
+-> Installation & Setup
+
+
 # 1. Clone the repository
 git clone https://github.com/YOUR_USERNAME/expense-tracker.git
 cd expense-tracker
@@ -65,13 +60,12 @@ pip install -r requirements.txt
 python main.py
 ```
 
-**Requirements:** Python 3.8+
+Requirements: Python 3.8+
 
----
 
-## 📸 Screenshots
+-> Screenshots
 
-### Main Menu
+-> Main Menu
 ```
   ╔══════════════════════════════════════════════════════╗
   ║      💰  SMART EXPENSE TRACKER WITH INSIGHTS  💰     ║
@@ -92,7 +86,7 @@ python main.py
   └─────────────────────────────────────────────────┘
 ```
 
-### Summary Output
+-> Summary Output
 ```
   OVERALL SUMMARY
   ──────────────────────────────────────────────────
@@ -113,7 +107,6 @@ python main.py
 ```
 
 ### Prediction Output
-```
   NEXT MONTH SPENDING FORECAST
   ───────────────────────────────────────────────────────
   Linear Regression Forecast  :    ₹13,240.00
@@ -122,9 +115,8 @@ python main.py
   ★ Ensemble Prediction        :    ₹13,053.00
 ```
 
----
 
-## 🧠 How the Prediction Works
+-> How the Prediction Works
 
 The prediction module uses an **ensemble of 3 methods**:
 
@@ -136,38 +128,33 @@ The prediction module uses an **ensemble of 3 methods**:
 
 ---
 
-## 📊 Charts Generated
+-> Charts Generated
 
-| Chart | File | Description |
-|---|---|---|
-| Category Pie | `category_pie.png` | Donut chart of spending distribution |
-| Daily Trend | `daily_trend.png` | Line chart with 7-day rolling average |
-| Monthly Comparison | `monthly_comparison.png` | Grouped bar chart by month & category |
-| Full Report | `full_report.png` | 4-panel dashboard combining all charts |
+Category Pie - `category_pie.png` - Donut chart of spending distribution 
+Daily Trend - `daily_trend.png` - Line chart with 7-day rolling average 
+Monthly Comparison - `monthly_comparison.png` - Grouped bar chart by month & category 
+Full Report - `full_report.png` - 4-panel dashboard combining all charts 
 
----
 
-## 🔧 Tech Stack
+-> Tech Stack
 
-- **Python 3.8+** — Core language
-- **Pandas** — Data storage, filtering, groupby aggregations
-- **Matplotlib** — Chart generation with dark theme
-- **NumPy** — Statistical calculations (regression, moving averages)
-- **CSV** — Lightweight file-based persistence (no database needed)
+- Python 3.8+  — Core language
+- Pandas — Data storage, filtering, groupby aggregations
+- Matplotlib — Chart generation with dark theme
+- NumPy — Statistical calculations (regression, moving averages)
+- CSV — Lightweight file-based persistence (no database needed)
 
----
 
-## 💡 Future Improvements
+-> Future Improvements
 
-- [ ] Export reports to PDF
-- [ ] Email monthly summary
-- [ ] Currency conversion support
-- [ ] Budget alerts / threshold notifications
-- [ ] Web dashboard with Flask/Streamlit
+- Export reports to PDF
+- Email monthly summary
+- Currency conversion support
+- Budget alerts / threshold notifications
+- Web dashboard with Flask/Streamlit
 
----
 
-## 👨‍💻 Author
+-> Author
 
 Built as a Python developer portfolio project demonstrating:
 - CLI application design
@@ -176,8 +163,7 @@ Built as a Python developer portfolio project demonstrating:
 - Statistical prediction modeling
 - Clean modular code architecture
 
----
 
-## 📄 License
+-> License
 
 MIT License — feel free to fork and customize!
